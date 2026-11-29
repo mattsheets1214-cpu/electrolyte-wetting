@@ -1,0 +1,928 @@
+1
+00:00:00,800 --> 00:00:04,560
+Hi, my name is Matthew. I'm a chemical
+
+2
+00:00:02,720 --> 00:00:05,920
+engineering student at UC. And let's
+
+3
+00:00:04,560 --> 00:00:08,880
+talk about batteries and how fluid
+
+4
+00:00:05,920 --> 00:00:11,360
+mechanics principles apply to them. A
+
+5
+00:00:08,880 --> 00:00:13,840
+lithium ion cell is a sandwich of porous
+
+6
+00:00:11,360 --> 00:00:16,400
+layers, an anoid coating, a separator,
+
+7
+00:00:13,840 --> 00:00:18,560
+and a cat coating with metal foils on
+
+8
+00:00:16,400 --> 00:00:20,240
+the outside. Lithium ions only move
+
+9
+00:00:18,560 --> 00:00:22,000
+through liquid. So before the cell
+
+10
+00:00:20,240 --> 00:00:23,920
+works, electrolyte has to soak into
+
+11
+00:00:22,000 --> 00:00:26,320
+every single pore. Neutron imaging of
+
+12
+00:00:23,920 --> 00:00:28,960
+hardcase cells show that soak takes
+
+13
+00:00:26,320 --> 00:00:31,359
+about 100 minutes at normal pressure and
+
+14
+00:00:28,960 --> 00:00:33,040
+about 50 under vacuum and the liquid
+
+15
+00:00:31,359 --> 00:00:36,399
+creeps in from the edges towards the
+
+16
+00:00:33,040 --> 00:00:38,879
+center. But one straight pour through 70
+
+17
+00:00:36,399 --> 00:00:40,559
+microns coating fills in about 3
+
+18
+00:00:38,879 --> 00:00:42,160
+milliseconds. So where does that 1 hour
+
+19
+00:00:40,559 --> 00:00:45,160
+come from? Let's build the answer from
+
+20
+00:00:42,160 --> 00:00:45,160
+scratch.
+
+21
+00:00:45,600 --> 00:00:49,920
+Two forces fight over the liquid.
+
+22
+00:00:48,079 --> 00:00:52,160
+Surface tension pulls it into the pores
+
+23
+00:00:49,920 --> 00:00:54,320
+and viscosity drags on it. Here's the
+
+24
+00:00:52,160 --> 00:00:56,160
+order. surface tension, then the contact
+
+25
+00:00:54,320 --> 00:00:57,840
+angle, then capital A pressure, then
+
+26
+00:00:56,160 --> 00:00:59,280
+viscosity drag, and then we put it all
+
+27
+00:00:57,840 --> 00:01:01,440
+together. The punch line is one
+
+28
+00:00:59,280 --> 00:01:04,400
+equation. Distance goes as the square
+
+29
+00:01:01,440 --> 00:01:07,360
+root of time. Every number comes from a
+
+30
+00:01:04,400 --> 00:01:10,159
+real electrolyte, ECDMC with lithium
+
+31
+00:01:07,360 --> 00:01:12,080
+hexofllorine phosphate. And there is a
+
+32
+00:01:10,159 --> 00:01:14,880
+website where you can play with all of
+
+33
+00:01:12,080 --> 00:01:17,439
+it. Links in description.
+
+34
+00:01:14,880 --> 00:01:19,520
+Start with the surface down here in the
+
+35
+00:01:17,439 --> 00:01:21,520
+bulk. A molecule is pulled equally in
+
+36
+00:01:19,520 --> 00:01:23,840
+every direction by its neighbors. So the
+
+37
+00:01:21,520 --> 00:01:26,240
+net force is zero. But a molecule at
+
+38
+00:01:23,840 --> 00:01:29,119
+surface has no neighbors above it. So it
+
+39
+00:01:26,240 --> 00:01:32,720
+gets pulled inward. That that means
+
+40
+00:01:29,119 --> 00:01:35,360
+making more surface codes.
+
+41
+00:01:32,720 --> 00:01:37,439
+That means making more surface costs
+
+42
+00:01:35,360 --> 00:01:40,400
+energy and the surface acts like a
+
+43
+00:01:37,439 --> 00:01:43,759
+stretch skin. Surface tension sigma is
+
+44
+00:01:40,400 --> 00:01:46,240
+that energy per unit area. A jewel per
+
+45
+00:01:43,759 --> 00:01:49,360
+square meter is a newton meter per
+
+46
+00:01:46,240 --> 00:01:51,840
+square meter which is just a newton per
+
+47
+00:01:49,360 --> 00:01:54,720
+meter. So sigma is also a force per
+
+48
+00:01:51,840 --> 00:01:57,520
+length pulling along the surface. For
+
+49
+00:01:54,720 --> 00:02:03,680
+our electrolyte, it's measured at 29.4
+
+50
+00:01:57,520 --> 00:02:07,799
+mton per meter at 25°. Water about 72.
+
+51
+00:02:03,680 --> 00:02:07,799
+So this stuff spreads easily.
+
+52
+00:02:08,800 --> 00:02:14,000
+That's one interface. Put the solid in
+
+53
+00:02:11,360 --> 00:02:16,080
+and you get three. Any two phases that
+
+54
+00:02:14,000 --> 00:02:18,000
+touch have their own interfacial
+
+55
+00:02:16,080 --> 00:02:20,239
+tension. Here a drop sits on a solid. So
+
+56
+00:02:18,000 --> 00:02:22,560
+solid gas, solid liquid, liquid gas all
+
+57
+00:02:20,239 --> 00:02:25,440
+meets along one line around the drop,
+
+58
+00:02:22,560 --> 00:02:27,760
+the contact line. Take a short piece of
+
+59
+00:02:25,440 --> 00:02:30,560
+that line. Each tension pulls along the
+
+60
+00:02:27,760 --> 00:02:33,200
+its own interface. Sigma solid gas pulls
+
+61
+00:02:30,560 --> 00:02:35,920
+outward along the solid. Sigma solid
+
+62
+00:02:33,200 --> 00:02:38,160
+liquid pulls inward and so does the flat
+
+63
+00:02:35,920 --> 00:02:41,120
+part of the liquid gas tension. Sigma
+
+64
+00:02:38,160 --> 00:02:43,280
+cosine theta. The line isn't moving. So
+
+65
+00:02:41,120 --> 00:02:44,879
+the force balance that's young equation
+
+66
+00:02:43,280 --> 00:02:46,560
+equation one theta is measured through
+
+67
+00:02:44,879 --> 00:02:48,319
+the liquid and it basically is the
+
+68
+00:02:46,560 --> 00:02:50,160
+scorecard for reading. We can't easily
+
+69
+00:02:48,319 --> 00:02:52,800
+measure the solid gas or solid liquid
+
+70
+00:02:50,160 --> 00:02:57,480
+tension. So in practice we measure theta
+
+71
+00:02:52,800 --> 00:02:57,480
+and use equation to explain it.
+
+72
+00:02:58,640 --> 00:03:03,360
+So what does the theta actually tell
+
+73
+00:03:00,720 --> 00:03:06,000
+you? Rearrange Young's equation. On the
+
+74
+00:03:03,360 --> 00:03:09,840
+left theta is 30° and the liquid spreads
+
+75
+00:03:06,000 --> 00:03:12,959
+out. on the right 120° and the the beads
+
+76
+00:03:09,840 --> 00:03:15,200
+up. The switch is at 90° because that's
+
+77
+00:03:12,959 --> 00:03:17,519
+where cosine theta changes changes
+
+78
+00:03:15,200 --> 00:03:19,760
+signs. If cosine theta is positive, the
+
+79
+00:03:17,519 --> 00:03:22,000
+pore pulls liquid in. If it's negative,
+
+80
+00:03:19,760 --> 00:03:25,200
+you have to push it in. For our
+
+81
+00:03:22,000 --> 00:03:28,640
+electrolyte, the measured angle is 15.2°
+
+82
+00:03:25,200 --> 00:03:32,560
+on the ceramic coating separator and
+
+83
+00:03:28,640 --> 00:03:34,799
+46.2 on the plain polythane.
+
+84
+00:03:32,560 --> 00:03:37,599
+Nobody measured it on the on an
+
+85
+00:03:34,799 --> 00:03:41,080
+electrode. So the model uses 30° right
+
+86
+00:03:37,599 --> 00:03:41,080
+between the two.
+
+87
+00:03:42,319 --> 00:03:47,200
+Now shrink the surface down into a pore.
+
+88
+00:03:44,720 --> 00:03:51,680
+Put the liquid in a round pore of radius
+
+89
+00:03:47,200 --> 00:03:54,080
+R. The minis the miniscus the meniscus
+
+90
+00:03:51,680 --> 00:03:56,879
+the meniscus grabs the wall all the way
+
+91
+00:03:54,080 --> 00:04:00,319
+around. So the contact line is the
+
+92
+00:03:56,879 --> 00:04:02,799
+circumference 2 pi r along the pore. The
+
+93
+00:04:00,319 --> 00:04:05,280
+pole is sigma cosine theta per unit
+
+94
+00:04:02,799 --> 00:04:08,480
+length. So the total force is 2 pi r
+
+95
+00:04:05,280 --> 00:04:11,680
+sigma cosine theta. Spread that over the
+
+96
+00:04:08,480 --> 00:04:15,920
+pore area p<unk> r^ 2 and you get a
+
+97
+00:04:11,680 --> 00:04:20,239
+pressure. Pi cancels, pi cancels, 1 r
+
+98
+00:04:15,920 --> 00:04:23,440
+cancels, and you're left with um pc equ=
+
+99
+00:04:20,239 --> 00:04:26,080
+2 sigma cossine theta / r. That's
+
+100
+00:04:23,440 --> 00:04:28,560
+equation two. It's the gas pressure
+
+101
+00:04:26,080 --> 00:04:30,800
+minus the liquid pressure. So So the
+
+102
+00:04:28,560 --> 00:04:33,520
+liquid just behind the meniscus gets
+
+103
+00:04:30,800 --> 00:04:36,560
+sucked forward. have the radius and you
+
+104
+00:04:33,520 --> 00:04:40,000
+double the pole. Forces grows like r but
+
+105
+00:04:36,560 --> 00:04:43,919
+area grows like r squared. Plug it plug
+
+106
+00:04:40,000 --> 00:04:47,280
+in our baseline sigma 29.4 millton per
+
+107
+00:04:43,919 --> 00:04:51,280
+meter theta 30° and and a half micron
+
+108
+00:04:47,280 --> 00:04:54,639
+pore. That's about 102 kilopascals.
+
+109
+00:04:51,280 --> 00:04:58,000
+One atmospheric of suction from surface
+
+110
+00:04:54,639 --> 00:05:01,520
+tension alone. And at 120° it flips to
+
+111
+00:04:58,000 --> 00:05:04,520
+minus 58.8 kilopascals. So you'd have to
+
+112
+00:05:01,520 --> 00:05:04,520
+push
+
+113
+00:05:06,320 --> 00:05:11,680
+constant pull. So why does the liquid
+
+114
+00:05:08,639 --> 00:05:14,639
+just shoot in drag behind the meniscus?
+
+115
+00:05:11,680 --> 00:05:17,919
+The liquid column flows like pipe flow
+
+116
+00:05:14,639 --> 00:05:23,919
+laminer a palabic profile and no slip at
+
+117
+00:05:17,919 --> 00:05:28,000
+the wall. That's hagen policy policy
+
+118
+00:05:23,919 --> 00:05:30,080
+hagen policy with a filled length L as
+
+119
+00:05:28,000 --> 00:05:32,240
+the pipe length. Equation three. The
+
+120
+00:05:30,080 --> 00:05:34,639
+format moves at the average velocity.
+
+121
+00:05:32,240 --> 00:05:37,360
+The flow rate divided by the pore area.
+
+122
+00:05:34,639 --> 00:05:39,759
+Equation four. Here's the key. L the
+
+123
+00:05:37,360 --> 00:05:42,479
+length already filled is on the bottom.
+
+124
+00:05:39,759 --> 00:05:45,120
+Every micrometer you fill adds drag.
+
+125
+00:05:42,479 --> 00:05:48,080
+Constant pull growing drag. So the front
+
+126
+00:05:45,120 --> 00:05:53,280
+keeps flowing down. So flow resistance
+
+127
+00:05:48,080 --> 00:05:56,240
+goes as mul over r to the 4th. Quick
+
+128
+00:05:53,280 --> 00:06:00,080
+check that it's laminer. At one
+
+129
+00:05:56,240 --> 00:06:03,759
+centimeter, the front moves 72.3 microns
+
+130
+00:06:00,080 --> 00:06:07,360
+per second at Real's number of 2* 10 to
+
+131
+00:06:03,759 --> 00:06:10,639
+the minus 5 way under 2300. So ler is
+
+132
+00:06:07,360 --> 00:06:12,960
+it. Now put the pull into the drag
+
+133
+00:06:10,639 --> 00:06:15,280
+equation. Start from the front velocity
+
+134
+00:06:12,960 --> 00:06:16,720
+equation four. With no applied pressure,
+
+135
+00:06:15,280 --> 00:06:19,280
+the driving pressure is just the
+
+136
+00:06:16,720 --> 00:06:25,039
+capillary pressure. 2 sigma cosine theta
+
+137
+00:06:19,280 --> 00:06:28,319
+/ r. Substitute r^ 2 * 1 / r leaves 1 r
+
+138
+00:06:25,039 --> 00:06:32,080
+and 2 over8 is a quarter. Separate the
+
+139
+00:06:28,319 --> 00:06:34,560
+variables l dl or on the left everything
+
+140
+00:06:32,080 --> 00:06:38,240
+constant on the right. Integrate from an
+
+141
+00:06:34,560 --> 00:06:40,800
+empty pore where l is 0 at time 0
+
+142
+00:06:38,240 --> 00:06:46,000
+multiply by 2 and there is it. There it
+
+143
+00:06:40,800 --> 00:06:50,720
+is. L^2= r sigma cosine theta / 2 mu *
+
+144
+00:06:46,000 --> 00:06:53,199
+t. Lucas washer's equation 6. So L2
+
+145
+00:06:50,720 --> 00:06:56,240
+grows linearly with time which means
+
+146
+00:06:53,199 --> 00:06:59,840
+distance goes like the square root of
+
+147
+00:06:56,240 --> 00:07:03,360
+time. Flip it around for time. T = 2 mu
+
+148
+00:06:59,840 --> 00:07:06,720
+L^2 over R sigma cosine theta. Equation
+
+149
+00:07:03,360 --> 00:07:08,960
+7. Everything in front of it everything
+
+150
+00:07:06,720 --> 00:07:11,199
+everything in front of T is one number
+
+151
+00:07:08,960 --> 00:07:13,840
+for a given liquid and pour. Call it
+
+152
+00:07:11,199 --> 00:07:20,639
+Washburn coefficient. For our baseline
+
+153
+00:07:13,840 --> 00:07:22,880
+it's about 1.45 * 10 - 6 m/s.
+
+154
+00:07:20,639 --> 00:07:25,520
+Let's see what Let's see what that does
+
+155
+00:07:22,880 --> 00:07:28,160
+to real distance. Left plot distance
+
+156
+00:07:25,520 --> 00:07:30,000
+against time. Fast at first, then slower
+
+157
+00:07:28,160 --> 00:07:32,560
+and slower. That's the square root
+
+158
+00:07:30,000 --> 00:07:36,160
+shape. The three curves are measured
+
+159
+00:07:32,560 --> 00:07:40,560
+angles 15.2 and 46.2°
+
+160
+00:07:36,160 --> 00:07:44,479
+plus our 30° baseline flow. Follow the
+
+161
+00:07:40,560 --> 00:07:47,840
+orange dots. 2.5 cm takes 7.2 minutes
+
+162
+00:07:44,479 --> 00:07:49,919
+and 5 cm takes 28.8, 8 double the
+
+163
+00:07:47,840 --> 00:07:52,479
+distance four times the time. Four times
+
+164
+00:07:49,919 --> 00:07:55,120
+the time. Right. Plot the same data
+
+165
+00:07:52,479 --> 00:07:58,080
+against root t straight line. So this
+
+166
+00:07:55,120 --> 00:08:01,919
+model the model holds. Now back to the
+
+167
+00:07:58,080 --> 00:08:06,319
+puzzle from the start through 170 micron
+
+168
+00:08:01,919 --> 00:08:10,000
+coding about 3.4 milliseconds. 1 cm in
+
+169
+00:08:06,319 --> 00:08:16,000
+from the edge 69 seconds and the edge to
+
+170
+00:08:10,000 --> 00:08:20,720
+center of a 5cm cell 28.8 minutes. 5 cm
+
+171
+00:08:16,000 --> 00:08:26,479
+is 714 times longer than 70 microns. So
+
+172
+00:08:20,720 --> 00:08:29,199
+it takes 714 squared about 510,000
+
+173
+00:08:26,479 --> 00:08:30,639
+times longer. The inplane path is the
+
+174
+00:08:29,199 --> 00:08:32,800
+whole story. That's why the neutron
+
+175
+00:08:30,639 --> 00:08:35,839
+imaging shows waiting from the edges in
+
+176
+00:08:32,800 --> 00:08:40,080
+and contact angle only centers through
+
+177
+00:08:35,839 --> 00:08:42,479
+cosine theta. Going from 15.2 to 46.2°
+
+178
+00:08:40,080 --> 00:08:45,479
+stretches every time by a factor of
+
+179
+00:08:42,479 --> 00:08:45,479
+1.39.
+
+180
+00:08:47,279 --> 00:08:52,160
+The straight pore real pores aren't
+
+181
+00:08:49,760 --> 00:08:55,839
+straight. If the straight line distance
+
+182
+00:08:52,160 --> 00:08:59,760
+is X, the liquid actually travels to * X
+
+183
+00:08:55,839 --> 00:09:02,240
+where towel the tority is at least one.
+
+184
+00:08:59,760 --> 00:09:05,360
+You winding cost you twice. First, a
+
+185
+00:09:02,240 --> 00:09:08,080
+longer trip you travel tow x instead of
+
+186
+00:09:05,360 --> 00:09:12,080
+x. Second, a longer column dragging
+
+187
+00:09:08,080 --> 00:09:15,600
+behind the front. So more viscous drag.
+
+188
+00:09:12,080 --> 00:09:18,480
+Plug L equals to X into Washburn and
+
+189
+00:09:15,600 --> 00:09:21,360
+time picks up Tao squared. That's the
+
+190
+00:09:18,480 --> 00:09:25,839
+equation A. If Tao is two, the 5 cm fill
+
+191
+00:09:21,360 --> 00:09:28,320
+goes from 28.8 minutes to 115. That TOAO
+
+192
+00:09:25,839 --> 00:09:30,560
+is illustrative, not measured. And the
+
+193
+00:09:28,320 --> 00:09:34,560
+TOA squared rule belongs to the single
+
+194
+00:09:30,560 --> 00:09:36,800
+pore model. Last problem. Close one end
+
+195
+00:09:34,560 --> 00:09:40,480
+of the pore like it pour through the
+
+196
+00:09:36,800 --> 00:09:43,360
+coating that capped by the metal foil.
+
+197
+00:09:40,480 --> 00:09:45,600
+The gas inside has nowhere to go. So the
+
+198
+00:09:43,360 --> 00:09:48,800
+liquid comes in, it gets squeezed and
+
+199
+00:09:45,600 --> 00:09:50,959
+pushes back. Boil's law. If a fraction F
+
+200
+00:09:48,800 --> 00:09:54,560
+of the pore is filled, the gas pressure
+
+201
+00:09:50,959 --> 00:09:57,600
+rises to P G0
+
+202
+00:09:54,560 --> 00:10:00,320
+over 1 minus F. Filling stops when the
+
+203
+00:09:57,600 --> 00:10:02,640
+gas pushes back as hard as the liquid
+
+204
+00:10:00,320 --> 00:10:06,640
+pressure plus the capillary pool. Solve
+
+205
+00:10:02,640 --> 00:10:10,240
+for F and you get 1 minus PG0
+
+206
+00:10:06,640 --> 00:10:13,839
+or P L + PC. Starting from one
+
+207
+00:10:10,240 --> 00:10:16,880
+atmospheric that's only 50% full. Pull a
+
+208
+00:10:13,839 --> 00:10:18,399
+vacuum to 1 kilopascal first and it's
+
+209
+00:10:16,880 --> 00:10:21,120
+99.5%.
+
+210
+00:10:18,399 --> 00:10:24,720
+That's why fraction that's why factories
+
+211
+00:10:21,120 --> 00:10:27,360
+fill cells under vacuum. The final file
+
+212
+00:10:24,720 --> 00:10:30,240
+fraction doesn't depend on pore length.
+
+213
+00:10:27,360 --> 00:10:32,399
+Only the time to get there does. Okay.
+
+214
+00:10:30,240 --> 00:10:34,640
+Five things to take away. One, distance
+
+215
+00:10:32,399 --> 00:10:36,480
+goes with root time. So time goes with
+
+216
+00:10:34,640 --> 00:10:39,120
+distance squared. Two, the capillary
+
+217
+00:10:36,480 --> 00:10:43,440
+pole is huge. About an atmosphere liquid
+
+218
+00:10:39,120 --> 00:10:46,079
+wets above 90° there's none. Three,
+
+219
+00:10:43,440 --> 00:10:49,920
+small pores pull harder but fill slower.
+
+220
+00:10:46,079 --> 00:10:53,120
+The poles goes as 1 / r but the drag per
+
+221
+00:10:49,920 --> 00:10:56,160
+length goes as 1 / r 2. So the drag
+
+222
+00:10:53,120 --> 00:11:00,320
+wins. Four. Winding paths cost you
+
+223
+00:10:56,160 --> 00:11:02,399
+squared. Winding paths cost you squared.
+
+224
+00:11:00,320 --> 00:11:05,519
+Five. Trapped gas stops at dead end
+
+225
+00:11:02,399 --> 00:11:07,839
+pores at half full and vacuums take it
+
+226
+00:11:05,519 --> 00:11:10,640
+to 99.5%.
+
+227
+00:11:07,839 --> 00:11:14,720
+Limits one idolized pore, no pore size
+
+228
+00:11:10,640 --> 00:11:17,680
+spread, no network, no electrochemistry.
+
+229
+00:11:14,720 --> 00:11:20,959
+These are trends, not a prediction for
+
+230
+00:11:17,680 --> 00:11:22,640
+the real cell. The website lets you move
+
+231
+00:11:20,959 --> 00:11:26,839
+every slider yourself. Link in
+
+232
+00:11:22,640 --> 00:11:26,839
+description. Thanks for watching.
+

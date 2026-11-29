@@ -115,10 +115,23 @@ describe('journal writing style (main paper prose)', () => {
 
 describe('AI project documentation record stays honest (presented in the slides, not on the site)', () => {
   // When you add real material, update the matching expectation deliberately.
-  it('video id is the real published video; verbatim transcript stays empty until supplied', () => {
+  it('video id is the real published video; transcript is the unedited YouTube caption file', async () => {
     expect(VIDEO.youtubeId).toBe('xwVquPQwv8U');
     expect(VIDEO.youtubeId).toMatch(/^[A-Za-z0-9_-]{11}$/);
-    expect(VIDEO.autoTranscript).toBeNull();
+    const { createHash } = await import('node:crypto');
+    const bytes = fs.readFileSync('src/content/transcript.srt');
+    // SHA-256 of captions.srt as downloaded from YouTube by the author (29 Nov 2026).
+    expect(createHash('sha256').update(bytes).digest('hex')).toBe('ac94bf14c67fa76de22a2bfd65e9763a6aee71b0e6c1fbdbfb965c7233e13620');
+    expect(VIDEO.autoTranscript).toBe(bytes.toString('utf8'));
+  });
+  it('rendered transcript keeps every caption, in order, word for word', async () => {
+    const { parseSrt } = await import('../src/content/transcript.js');
+    const cues = parseSrt(VIDEO.autoTranscript);
+    expect(cues).toHaveLength(232);
+    expect(cues.map((c) => c.index)).toEqual(cues.map((_, i) => i + 1));
+    const rawText = VIDEO.autoTranscript.replace(/\r\n/g, '\n').split('\n').filter((l) => l.trim() && !/^\d+$/.test(l) && !/-->/.test(l)).join(' ');
+    expect(cues.map((c) => c.text).join(' ').split(/\s+/)).toEqual(rawText.split(/\s+/));
+    expect(cues[0].text).toBe("Hi, my name is Matthew. I'm a chemical");
   });
   it('independent critique, second implementation, comparison and reflection stay empty until supplied', () => {
     expect(AI_DOCS.independentCritique).toBeNull();

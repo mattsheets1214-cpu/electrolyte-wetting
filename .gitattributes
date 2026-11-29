@@ -1,0 +1,2 @@
+# Keep the YouTube caption file byte-for-byte as downloaded (CRLF line endings).
+*.srt -text

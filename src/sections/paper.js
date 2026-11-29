@@ -7,6 +7,7 @@ import { META, ABSTRACT, NOMENCLATURE, SECTIONS, BACK_MATTER } from '../content/
 import { SOFTWARE, byId } from '../content/references.js';
 import { PAPER_REFS, CITE_NUMBER } from '../content/citations.js';
 import { VIDEO } from '../content/video.js';
+import { parseSrt, shortTime } from '../content/transcript.js';
 import { renderMarkup, eqLabel } from '../ui/markup.js';
 import { tex, md } from '../ui/math.js';
 import { esc } from '../ui/dom.js';
@@ -44,6 +45,7 @@ const OUTLINE = [
   ...SECTIONS.map((s) => ({ id: s.id, label: `${s.num}. ${s.title}` })),
   { id: 'declarations', label: 'Declarations' },
   { id: 'references', label: 'References' },
+  ...(VIDEO.autoTranscript ? [{ id: 'transcript', label: 'Video transcript' }] : []),
 ];
 
 export function render(root) {
@@ -69,7 +71,7 @@ export function render(root) {
       <div class="video-slot video-slot--filled">
         <iframe src="https://www.youtube-nocookie.com/embed/${encodeURIComponent(VIDEO.youtubeId)}" title="${esc(VIDEO.title || 'Video presentation')}" loading="lazy" allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
       </div>
-      <p class="small"><a href="https://www.youtube.com/watch?v=${encodeURIComponent(VIDEO.youtubeId)}">Watch on YouTube</a></p>
+      <p class="small"><a href="https://www.youtube.com/watch?v=${encodeURIComponent(VIDEO.youtubeId)}">Watch on YouTube</a>${VIDEO.autoTranscript ? ' · <a href="#transcript">Read the transcript</a>' : ''}</p>
     </section>` : ''}
 
     <section class="abstract" id="abstract" aria-labelledby="abstract-h">
@@ -98,6 +100,13 @@ export function render(root) {
       <ol class="refs refs--numbered">${PAPER_REFS.map((id) => refEntry(byId[id])).join('')}</ol>
       <p class="small muted">Further sources cited only in the <a href="#/supplement">supplementary material</a> are listed there.</p>
     </section>
+
+    ${VIDEO.autoTranscript ? `
+    <section class="paper-section back-matter transcript" id="transcript" aria-labelledby="transcript-h">
+      <h2 id="transcript-h">Video transcript</h2>
+      <p class="small muted">YouTube's auto-generated transcript of the video presentation, reproduced verbatim and unedited, including its recognition errors. Times are the start of each caption.</p>
+      <ol class="transcript-cues">${parseSrt(VIDEO.autoTranscript).map((c) => `<li><span class="transcript-time">${esc(shortTime(c.start))}</span> ${esc(c.text).replace(/\n/g, '<br>')}</li>`).join('')}</ol>
+    </section>` : ''}
   </article>
   </div>`;
 

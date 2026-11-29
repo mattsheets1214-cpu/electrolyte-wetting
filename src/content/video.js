@@ -7,9 +7,12 @@
  * (do not edit or correct it). Until then the site shows clearly labelled
  * empty slots — never a made-up link or transcript.
  */
+import { TRANSCRIPT_SRT } from './transcript.js';
+
 export const VIDEO = {
   youtubeId: 'xwVquPQwv8U', // https://youtu.be/xwVquPQwv8U
   title: null,
   recordedOn: null,
-  autoTranscript: null,
+  /** YouTube's auto-generated transcript, verbatim (see transcript.js / transcript.srt). */
+  autoTranscript: TRANSCRIPT_SRT,
 };
