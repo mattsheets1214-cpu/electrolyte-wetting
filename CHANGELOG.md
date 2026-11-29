@@ -2,6 +2,18 @@
 
 All significant changes. Newest first. Dates are YYYY-MM-DD.
 
+## [2.4.0] — 2026-11-29 — verbatim video transcript (branch `add-video-transcript`, awaiting review)
+
+### Added
+- **Video transcript** section at the end of the paper page (and in the section outline): YouTube's auto-generated transcript of the video presentation, shown caption by caption with start times, word for word and unedited, including YouTube's recognition errors. A "Read the transcript" link sits under the embedded video.
+- `src/content/transcript.srt`: the caption file exactly as downloaded from YouTube by the author (CRLF kept; `.gitattributes` stops Git from changing its line endings). `src/content/transcript.js` parses it for display without changing any text.
+
+### Changed
+- `VIDEO.autoTranscript` now holds the caption file instead of `null`.
+
+### Tests
+- The content test now checks the caption file's SHA-256 against the downloaded file, that `VIDEO.autoTranscript` is that file byte for byte, and that the rendered cues keep all 232 captions in order with identical words.
+
 ## [2.3.0] — 2026-11-24 — YouTube video added (branch `add-youtube-video`, awaiting review)
 
 ### Added

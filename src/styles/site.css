@@ -178,6 +178,10 @@ td.num, th.num { text-align: right; }
 .paper-video { margin: var(--space-5) 0; }
 .paper-video .video-slot { margin: var(--space-3) auto var(--space-2); }
 @media print { .paper-video { display: none; } }
+.transcript-cues { list-style: none; padding: 0; margin: var(--space-3) 0 0; max-height: 32rem; overflow-y: auto; border-top: 1px solid var(--ink-3); border-bottom: 1px solid var(--ink-3); }
+.transcript-cues li { padding: 0.3rem 0; line-height: 1.45; }
+.transcript-time { display: inline-block; min-width: 3.5em; font-family: 'IBM Plex Mono', monospace; font-size: 0.85em; color: var(--ink-2); }
+@media print { .transcript-cues { max-height: none; overflow: visible; } }
 
 /* ------------------------------------------------------------------ lab */
 .lab { display: grid; grid-template-columns: 300px minmax(0, 1fr); gap: var(--space-6); align-items: start; }
