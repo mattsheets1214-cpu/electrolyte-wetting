@@ -2,6 +2,17 @@
 
 All significant changes. Newest first. Dates are YYYY-MM-DD.
 
+## [2.5.0] — 2026-11-29 — second implementation (Model B) and model comparison (branch `add-model-b-comparison`, awaiting review)
+
+Repository record only; nothing on the website changes.
+
+### Added
+- `docs/evidence/model-b/`: a frozen specification (`SPEC.md`, written from the 22 Oct blueprint, with no expected numbers), the independent Python solver built from it by Claude Sonnet 5.5 (`model_b.py`, its own 26 tests and `NOTES.md`), the prompt it was given (verbatim, in `README.md`), 19 shared closed-form cases (the 15 reference cases plus 4 new ones), and scripts that run both models on them (`run_model_a.mjs`, `compare.py`).
+- Result: both models pass 19/19 at the same tolerances. Worst relative error in the numerically integrated t95 is 2.4e-8 (Model A) and 3.4e-13 (Model B).
+
+### Changed
+- `src/content/aiDocs.js`: lists ChatGPT (secondary assistant; wrote no code) and Claude Sonnet 5.5 (Model B); fills `modelB` and `sharedTestResults`; records the slide-rule removal as accepted (done in #7, previously still marked pending); adds the author's reflection from his presentation slides, verbatim.
+- `tests/content.test.js`: the honesty test now checks that Model B is a different model and that its evidence files exist. The independent critique and the comparison stay `null` until supplied.
 ## [2.4.0] — 2026-11-29 — verbatim video transcript (branch `add-video-transcript`, awaiting review)
 
 ### Added
