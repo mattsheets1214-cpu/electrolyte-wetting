@@ -133,11 +133,16 @@ describe('AI project documentation record stays honest (presented in the slides,
     expect(cues.map((c) => c.text).join(' ').split(/\s+/)).toEqual(rawText.split(/\s+/));
     expect(cues[0].text).toBe("Hi, my name is Matthew. I'm a chemical");
   });
-  it('independent critique, second implementation, comparison and reflection stay empty until supplied', () => {
+  it('independent critique and comparison stay empty until supplied; Model B and reflection point at real material', () => {
     expect(AI_DOCS.independentCritique).toBeNull();
-    expect(AI_DOCS.implementations.modelB).toBeNull();
     expect(AI_DOCS.implementations.comparison).toBeNull();
-    expect(AI_DOCS.contribution.reflection).toBeNull();
+    // Model B is a different model from Model A, and its evidence folder exists.
+    expect(AI_DOCS.implementations.modelB.name).not.toBe(AI_DOCS.implementations.modelA.name);
+    for (const f of ['SPEC.md', 'model_b.py', 'test_model_b.py', 'shared_cases.json', 'compare.py', 'README.md']) {
+      expect(fs.existsSync(`${AI_DOCS.implementations.modelB.link}${f}`)).toBe(true);
+    }
+    expect(AI_DOCS.implementations.sharedTestResults.length).toBeGreaterThan(0);
+    expect(typeof AI_DOCS.contribution.reflection).toBe('string');
   });
   it('a same-model critique is never labelled independent', () => {
     for (const c of AI_DOCS.critiques) if (c.by.startsWith('Claude')) expect(c.independent).toBe(false);

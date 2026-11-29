@@ -1,0 +1,342 @@
+{
+ "modeA": [
+  {
+   "name": "baseline 70 um",
+   "inputs": {
+    "r": 5e-07,
+    "sigma": 0.0294,
+    "thetaDeg": 30.0,
+    "mu": 0.0044,
+    "X": 7e-05,
+    "dpApplied": 0.0,
+    "tau": 1.0
+   },
+   "expected": {
+    "fills": true,
+    "pc": 101844.58748505,
+    "tTarget": 0.0033871215792458035
+   },
+   "set": "reference"
+  },
+  {
+   "name": "baseline 1 cm",
+   "inputs": {
+    "r": 5e-07,
+    "sigma": 0.0294,
+    "thetaDeg": 30.0,
+    "mu": 0.0044,
+    "X": 0.01,
+    "dpApplied": 0.0,
+    "tau": 1.0
+   },
+   "expected": {
+    "fills": true,
+    "pc": 101844.58748505,
+    "tTarget": 69.12493018868989
+   },
+   "set": "reference"
+  },
+  {
+   "name": "baseline 5 cm",
+   "inputs": {
+    "r": 5e-07,
+    "sigma": 0.0294,
+    "thetaDeg": 30.0,
+    "mu": 0.0044,
+    "X": 0.05,
+    "dpApplied": 0.0,
+    "tau": 1.0
+   },
+   "expected": {
+    "fills": true,
+    "pc": 101844.58748505,
+    "tTarget": 1728.1232547172474
+   },
+   "set": "reference"
+  },
+  {
+   "name": "5 cm tau 2",
+   "inputs": {
+    "r": 5e-07,
+    "sigma": 0.0294,
+    "thetaDeg": 30.0,
+    "mu": 0.0044,
+    "X": 0.05,
+    "tau": 2.0,
+    "dpApplied": 0.0
+   },
+   "expected": {
+    "fills": true,
+    "pc": 101844.58748505,
+    "tTarget": 6912.49301886899
+   },
+   "set": "reference"
+  },
+  {
+   "name": "applied 50 kPa, r 2 um",
+   "inputs": {
+    "r": 2e-06,
+    "sigma": 0.0294,
+    "thetaDeg": 30.0,
+    "mu": 0.0044,
+    "X": 0.02,
+    "dpApplied": 50000.0,
+    "tau": 1.0
+   },
+   "expected": {
+    "fills": true,
+    "pc": 25461.1468712625,
+    "tTarget": 23.323260684105144
+   },
+   "set": "reference"
+  },
+  {
+   "name": "non-wetting pushed",
+   "inputs": {
+    "r": 5e-07,
+    "sigma": 0.0294,
+    "thetaDeg": 100.0,
+    "mu": 0.0044,
+    "X": 0.01,
+    "dpApplied": 50000.0,
+    "tau": 1.0
+   },
+   "expected": {
+    "fills": true,
+    "pc": -20421.025693631003,
+    "tTarget": 238.00690068161475
+   },
+   "set": "reference"
+  },
+  {
+   "name": "non-wetting no push",
+   "inputs": {
+    "r": 5e-07,
+    "sigma": 0.0294,
+    "thetaDeg": 120.0,
+    "mu": 0.0044,
+    "X": 0.01,
+    "dpApplied": 0.0,
+    "tau": 1.0
+   },
+   "expected": {
+    "fills": false
+   },
+   "set": "reference"
+  },
+  {
+   "name": "theta 90",
+   "inputs": {
+    "r": 5e-07,
+    "sigma": 0.0294,
+    "thetaDeg": 90.0,
+    "mu": 0.0044,
+    "X": 0.01,
+    "dpApplied": 0.0,
+    "tau": 1.0
+   },
+   "expected": {
+    "fills": false
+   },
+   "set": "reference"
+  },
+  {
+   "name": "viscous 8 mPa s",
+   "inputs": {
+    "r": 5e-07,
+    "sigma": 0.0294,
+    "thetaDeg": 30.0,
+    "mu": 0.008,
+    "X": 0.04,
+    "dpApplied": 0.0,
+    "tau": 1.0
+   },
+   "expected": {
+    "fills": true,
+    "pc": 101844.58748505,
+    "tTarget": 2010.907060034615
+   },
+   "set": "reference"
+  },
+  {
+   "name": "extra: theta 90, pushed 20 kPa",
+   "inputs": {
+    "r": 5e-07,
+    "sigma": 0.0294,
+    "thetaDeg": 90.0,
+    "mu": 0.0044,
+    "X": 0.01,
+    "dpApplied": 20000.0,
+    "tau": 1.0
+   },
+   "expected": {
+    "fills": true,
+    "pc": 0.0,
+    "tTarget": 352.0
+   },
+   "set": "extra (new)"
+  },
+  {
+   "name": "extra: tau 1.6, 1 cm",
+   "inputs": {
+    "r": 5e-07,
+    "sigma": 0.0294,
+    "thetaDeg": 30.0,
+    "mu": 0.0044,
+    "X": 0.01,
+    "tau": 1.6,
+    "dpApplied": 0.0
+   },
+   "expected": {
+    "fills": true,
+    "pc": 101844.58748505,
+    "tTarget": 176.95982128304607
+   },
+   "set": "extra (new)"
+  }
+ ],
+ "modeB": [
+  {
+   "name": "ambient gas",
+   "inputs": {
+    "r": 5e-07,
+    "sigma": 0.0294,
+    "thetaDeg": 30.0,
+    "mu": 0.0044,
+    "pg0": 101300.0,
+    "Lp": 7e-05,
+    "pL": 101300.0
+   },
+   "expected": {
+    "fills": true,
+    "fillEq": 0.5013403937850179,
+    "t95": 0.002122108353528153
+   },
+   "set": "reference"
+  },
+  {
+   "name": "10 kPa vacuum",
+   "inputs": {
+    "r": 5e-07,
+    "sigma": 0.0294,
+    "thetaDeg": 30.0,
+    "mu": 0.0044,
+    "pg0": 10000.0,
+    "Lp": 7e-05,
+    "pL": 101300.0
+   },
+   "expected": {
+    "fills": true,
+    "fillEq": 0.9507739776688073,
+    "t95": 0.0017105412414156658
+   },
+   "set": "reference"
+  },
+  {
+   "name": "1 kPa vacuum",
+   "inputs": {
+    "r": 5e-07,
+    "sigma": 0.0294,
+    "thetaDeg": 30.0,
+    "mu": 0.0044,
+    "pg0": 1000.0,
+    "Lp": 7e-05,
+    "pL": 101300.0
+   },
+   "expected": {
+    "fills": true,
+    "fillEq": 0.9950773977668808,
+    "t95": 0.0015515175399752844
+   },
+   "set": "reference"
+  },
+  {
+   "name": "long pore 1 cm, 30 kPa",
+   "inputs": {
+    "r": 5e-07,
+    "sigma": 0.0294,
+    "thetaDeg": 30.0,
+    "mu": 0.0044,
+    "pg0": 30000.0,
+    "Lp": 0.01,
+    "pL": 101300.0
+   },
+   "expected": {
+    "fills": true,
+    "fillEq": 0.8523219330064219,
+    "t95": 40.56773844354049
+   },
+   "set": "reference"
+  },
+  {
+   "name": "non-wetting, evacuated",
+   "inputs": {
+    "r": 5e-07,
+    "sigma": 0.0294,
+    "thetaDeg": 120.0,
+    "mu": 0.0044,
+    "pg0": 1000.0,
+    "Lp": 7e-05,
+    "pL": 101300.0
+   },
+   "expected": {
+    "fills": true,
+    "fillEq": 0.9764705882352941,
+    "t95": 0.007747668884635144
+   },
+   "set": "reference"
+  },
+  {
+   "name": "gas exceeds drive",
+   "inputs": {
+    "r": 5e-07,
+    "sigma": 0.0294,
+    "thetaDeg": 30.0,
+    "mu": 0.0044,
+    "pg0": 300000.0,
+    "Lp": 7e-05,
+    "pL": 101300.0
+   },
+   "expected": {
+    "fills": false
+   },
+   "set": "reference"
+  },
+  {
+   "name": "extra: perfect vacuum",
+   "inputs": {
+    "r": 5e-07,
+    "sigma": 0.0294,
+    "thetaDeg": 30.0,
+    "mu": 0.0044,
+    "pg0": 0.0,
+    "Lp": 7e-05,
+    "pL": 101300.0
+   },
+   "expected": {
+    "fills": true,
+    "fillEq": 1.0,
+    "t95": 0.0015325360318689829
+   },
+   "set": "extra (new)"
+  },
+  {
+   "name": "extra: theta 90, 10 kPa",
+   "inputs": {
+    "r": 5e-07,
+    "sigma": 0.0294,
+    "thetaDeg": 90.0,
+    "mu": 0.0044,
+    "pg0": 10000.0,
+    "Lp": 7e-05,
+    "pL": 101300.0
+   },
+   "expected": {
+    "fills": true,
+    "fillEq": 0.9012833168805529,
+    "t95": 0.0037361101859510974
+   },
+   "set": "extra (new)"
+  }
+ ]
+}

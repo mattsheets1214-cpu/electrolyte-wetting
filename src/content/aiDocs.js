@@ -20,7 +20,8 @@ export const AI_DOCS = {
     { role: 'Website code, tests and text (v1)', name: 'Claude Opus 5.5', provider: 'Anthropic', version: 'claude-opus-5-5', date: '2026-10-29' },
     { role: 'Scientific audit and corrections (Phase 1–3)', name: 'Claude Opus 5.5', provider: 'Anthropic', version: 'claude-opus-5-5', date: '2026-10-29' },
     { role: 'Restructuring into a journal-style paper', name: 'Claude Opus 5.5', provider: 'Anthropic', version: 'claude-opus-5-5', date: '2026-10-30' },
-    // Add the second model used for the independent critique / second implementation here.
+    { role: 'Brainstorming, explanations and paper review (secondary assistant; wrote no site code)', name: 'ChatGPT', provider: 'OpenAI', version: 'GPT-6', date: '2026-10 to 2026-11' },
+    { role: 'Second implementation (Model B) from a frozen specification', name: 'Claude Sonnet 5.5', provider: 'Anthropic', version: 'claude-sonnet-5-5', date: '2026-11-29' },
   ],
 
   planning: {
@@ -51,9 +52,12 @@ export const AI_DOCS = {
   implementations: {
     modelA: { name: 'Claude Opus 5.5', what: 'This website (code, tests, text).' },
     /** Second implementation from the same frozen specification by a different model: { name, what, link }. */
-    modelB: null,
+    modelB: { name: 'Claude Sonnet 5.5', what: 'Independent Python solver for both modes, built only from docs/evidence/model-b/SPEC.md (frozen 29 Nov 2026).', link: 'docs/evidence/model-b/' },
     /** Results of the SAME shared tests run on both implementations: [{ test, modelA, modelB, notes }]. */
-    sharedTestResults: [],
+    sharedTestResults: [
+      { test: '19 shared closed-form cases (15 reference + 4 new), docs/evidence/model-b/shared_cases.json', modelA: '19/19 pass', modelB: '19/19 pass', notes: 'Same tolerances for both: 1e-6 relative (p_c, t_target, fill fraction), 1e-4 (numerical t95).' },
+      { test: 'Worst relative error, numerical t95 (dead-end pore)', modelA: '2.4e-8', modelB: '3.4e-13', notes: 'Both far inside the 1e-4 tolerance; no difference in any number shown on the site.' },
+    ],
     /** Your comparison of the two models' performance, in your own words. */
     comparison: null,
   },
@@ -73,7 +77,7 @@ export const AI_DOCS = {
     { date: '2026-10-30', suggestion: 'Use numbered citations [1].', source: 'Claude', decision: 'accepted', reasoning: 'Numbered citations are common in engineering journals; the author knows of no University of Cincinnati requirement. Can be changed if the instructor prefers author–year.' },
     { date: '2026-10-30', suggestion: 'Limit the main paper to equations derivable with introductory fluid mechanics; move advanced material to a supplement.', source: 'Author (interpretation of the professor\'s feedback)', decision: 'accepted', reasoning: 'The author must be able to explain and defend every element of the main paper in Q&A.' },
     { date: '2026-10-30', suggestion: 'Move the AI project documentation off the website and into the project slide presentation.', source: 'Author', decision: 'accepted', reasoning: 'Owner request. The page was removed from the site (pull request #9); this file remains the record the slides are built from.' },
-    { date: '2026-10-30', suggestion: 'Remove the slide-rule animation from the landing page.', source: 'Claude', decision: 'pending', reasoning: 'Proposed in the restructuring pull request (decorative relative to the paper\'s figures); awaiting the author\'s review.' },
+    { date: '2026-10-30', suggestion: 'Remove the slide-rule animation from the landing page.', source: 'Claude', decision: 'accepted', reasoning: 'Decorative relative to the paper\'s figures. Removed with the Overview page in the restructuring (pull request #7), which the author reviewed and merged.' },
   ],
 
   /** Implementation decisions made by the AI while building v1 (29 Oct 2026); recorded for review. */
@@ -89,7 +93,7 @@ export const AI_DOCS = {
   contribution: {
     facts: 'Individual project by Matthew Sheets (University of Cincinnati, introductory fluid mechanics, 2026). He chose the topic, obtained the instructor\'s approval, set the requirements, directed the AI tools, and reviews and approves every change through GitHub pull requests before publication.',
     /** Your own reflection, in your own words: what you learned, what you would do differently, what AI did well and badly. */
-    reflection: null,
+    reflection: 'AI is a remarkably versatile tool that can create, teach, and help beginners enter unfamiliar territory. Still, when building in a domain where you have limited experience, reaching a finished product takes real effort and rework—because your output is ultimately bounded by your own knowledge of what to ask for and how to direct it.',
     /** Your own derivations or notes (e.g. scans of hand derivations): [{ title, file }]. */
     ownWork: [],
   },
