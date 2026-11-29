@@ -133,8 +133,10 @@ describe('AI project documentation record stays honest (presented in the slides,
     expect(cues.map((c) => c.text).join(' ').split(/\s+/)).toEqual(rawText.split(/\s+/));
     expect(cues[0].text).toBe("Hi, my name is Matthew. I'm a chemical");
   });
-  it('independent critique and comparison stay empty until supplied; Model B and reflection point at real material', () => {
-    expect(AI_DOCS.independentCritique).toBeNull();
+  it('comparison stays empty until supplied; independent critique, Model B and reflection point at real material', () => {
+    expect(AI_DOCS.independentCritique.by).toMatch(/ChatGPT/);
+    expect(fs.existsSync(AI_DOCS.independentCritique.file)).toBe(true);
+    expect(AI_DOCS.critiques.filter((c) => c.independent).every((c) => !c.by.startsWith('Claude'))).toBe(true);
     expect(AI_DOCS.implementations.comparison).toBeNull();
     // Model B is a different model from Model A, and its evidence folder exists.
     expect(AI_DOCS.implementations.modelB.name).not.toBe(AI_DOCS.implementations.modelA.name);

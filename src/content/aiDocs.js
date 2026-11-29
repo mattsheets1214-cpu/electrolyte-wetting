@@ -45,9 +45,17 @@ export const AI_DOCS = {
       summary: 'No critical errors; 4 major issues (missing Darcy/porosity treatment, Young–Laplace not derived from curvature, vacuum-filling boundary conditions not stated, thin contact-angle caveats) and 12 minor issues. Every displayed number matched an independently written Python reference within a relative difference of 3 × 10⁻⁶; one 5 % difference was a physical inertia effect already flagged by the site. Corrections were implemented in pull request #6.',
       note: 'Performed by the same model that built the site, so it is not an independent critique.',
     },
+    {
+      title: 'Critique of the plan (Model A blueprint)', by: 'ChatGPT (OpenAI)', date: '2026-11-29', independent: true,
+      summary: 'Approved the blueprint for implementation after modifications; 11 numbered improvements. See independentCritique and the decisions marked "ChatGPT (plan critique)".',
+      note: 'Requested after the site was built; reviews the 22 Oct plan as written. File: docs/evidence/chatgpt-plan-critique-2026-11-29.md. A second ChatGPT reply (docs/evidence/chatgpt-site-critique-2026-11-29.md) reviewed the website and repository, not the video, because the transcript was not included in the prompt.',
+    },
   ],
   /** Critique by a different AI model (paste it or link the saved file). */
-  independentCritique: null,
+  independentCritique: {
+    by: 'ChatGPT (OpenAI)', date: '2026-11-29', file: 'docs/evidence/chatgpt-plan-critique-2026-11-29.md',
+    summary: 'Critique of the 22 Oct Model A blueprint by a different model. Approved the scope and both modes; 11 improvements (5 high, 4 medium, 2 low). Main points: do not claim the tortuosity result is Darcy\'s law; label the trapped-gas model as a limiting case; treat r and θ as assumptions; use Davoodabadi et al. for trends only; define t95. Requested after implementation, so most points were already addressed; decisions are recorded below.',
+  },
 
   implementations: {
     modelA: { name: 'Claude Opus 5.5', what: 'This website (code, tests, text).' },
@@ -78,6 +86,17 @@ export const AI_DOCS = {
     { date: '2026-10-30', suggestion: 'Limit the main paper to equations derivable with introductory fluid mechanics; move advanced material to a supplement.', source: 'Author (interpretation of the professor\'s feedback)', decision: 'accepted', reasoning: 'The author must be able to explain and defend every element of the main paper in Q&A.' },
     { date: '2026-10-30', suggestion: 'Move the AI project documentation off the website and into the project slide presentation.', source: 'Author', decision: 'accepted', reasoning: 'Owner request. The page was removed from the site (pull request #9); this file remains the record the slides are built from.' },
     { date: '2026-10-30', suggestion: 'Remove the slide-rule animation from the landing page.', source: 'Claude', decision: 'accepted', reasoning: 'Decorative relative to the paper\'s figures. Removed with the Overview page in the restructuring (pull request #7), which the author reviewed and merged.' },
+    { date: '2026-11-29', suggestion: "ChatGPT plan critique #1 (high): Do not claim the tortuosity-scaled result is the same as Darcy's law.", source: 'ChatGPT (plan critique)', decision: 'modified', reasoning: "Already handled: the paper limits the \u03c4\u00b2 scaling to the single-pore model (#8), and Supplement S2 derives the Darcy equivalence only for a bundle of identical tubes, stated as such (#6). Kept that bounded derivation." },
+    { date: '2026-11-29', suggestion: "ChatGPT plan critique #2 (high): Label the trapped-gas model as a limiting closed-pore case.", source: 'ChatGPT (plan critique)', decision: 'accepted', reasoning: "Already in place: isothermal ideal gas, non-condensable gas, no escape path, a bound for one sealed pore and not whole-electrode saturation (#6, #8); Ramakrishnan et al. cited as the fuller treatment." },
+    { date: '2026-11-29', suggestion: "ChatGPT plan critique #3 (high): Treat r = 0.5 \u00b5m and \u03b8 = 30\u00b0 as illustrative assumptions.", source: 'ChatGPT (plan critique)', decision: 'accepted', reasoning: "Already in place: both are labelled \"assumption\" in the parameter table, with the measured ranges they are bounded by (#8)." },
+    { date: '2026-11-29', suggestion: "ChatGPT plan critique #4 (high): Add the original Washburn (1921) citation.", source: 'ChatGPT (plan critique)', decision: 'accepted', reasoning: "Already in place: Washburn (1921) and Lucas (1918) are references [3] and [4] of the paper." },
+    { date: '2026-11-29', suggestion: "ChatGPT plan critique #5 (high): Use Davoodabadi et al. for trends, not as validation of the single-pore model.", source: 'ChatGPT (plan critique)', decision: 'accepted', reasoning: "Already in place: the paper uses it only in the qualitative comparison table and states that validation is partial." },
+    { date: '2026-11-29', suggestion: "ChatGPT plan critique #6 (medium): Add a model-versus-reality diagram.", source: 'ChatGPT (plan critique)', decision: 'modified', reasoning: "The comparison already exists as the paper's Table 3 and Section 5 discussion; no separate diagram added this close to the presentation." },
+    { date: '2026-11-29', suggestion: "ChatGPT plan critique #7 (medium): Separate the vacuum (initial gas pressure) from trapped-gas compression (Boyle's law).", source: 'ChatGPT (plan critique)', decision: 'accepted', reasoning: "Already in place: the paper states that a lower initial gas pressure leaves less gas to be compressed, and Boyle's law describes the compression during filling." },
+    { date: '2026-11-29', suggestion: "ChatGPT plan critique #8 (medium): Show why inertia can be neglected.", source: 'ChatGPT (plan critique)', decision: 'accepted', reasoning: "Already in place: the paper states inertia matters only in a very brief initial stage [Fries & Dreyer 2008], and the interactive demonstration's validity panel checks it." },
+    { date: '2026-11-29', suggestion: "ChatGPT plan critique #9 (medium): Define t95 precisely as 95 % of the equilibrium penetration length.", source: 'ChatGPT (plan critique)', decision: 'accepted', reasoning: "Demonstration label changed from \"Time to 95 % of equilibrium\" to \"Time to reach 95 % of the equilibrium penetration length\"." },
+    { date: '2026-11-29', suggestion: "ChatGPT plan critique #10 (low): Distinguish penetration distance from pore-volume fraction.", source: 'ChatGPT (plan critique)', decision: 'accepted', reasoning: "Already in place for a uniform single pore (fill fraction = L/L_p), and the paper says the result is not whole-electrode saturation." },
+    { date: '2026-11-29', suggestion: "ChatGPT plan critique #11 (low): Verify every source from the actual publication.", source: 'ChatGPT (plan critique)', decision: 'modified', reasoning: "Each reference is labelled with how far it was checked (9 checked, 8 bibliographic; two books with pages still to be confirmed) rather than claiming all were read in full." },
   ],
 
   /** Implementation decisions made by the AI while building v1 (29 Oct 2026); recorded for review. */

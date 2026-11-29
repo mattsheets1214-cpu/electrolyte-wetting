@@ -269,7 +269,7 @@ export function render(root) {
     const t95 = b.t95Num != null ? formatTime(b.t95Num) : null;
     outputs.innerHTML = [
       out('Equilibrium fill L_eq/L_p', sig(b.fillNum * 100, 4), '%', `${E('eqFill')}: ${sig(b.fillEq * 100, 6)} %; numerical end state ${sig(b.fillNum * 100, 6)} %`, true),
-      out('Time to 95 % of equilibrium', t95 ? t95.value : '—', t95 ? t95.unit : '', b.t95Num != null ? `numerical solution of ${E('deadFront')}` : 'solver did not reach equilibrium'),
+      out('Time to reach 95 % of the equilibrium penetration length', t95 ? t95.value : '—', t95 ? t95.unit : '', b.t95Num != null ? `numerical solution of ${E('deadFront')}` : 'solver did not reach equilibrium'),
       out('Capillary pressure', sig(b.pc / 1e3, 4), 'kPa', `p_c = 2σ cos θ / r, ${E('pc')}`),
       out('Final gas pressure', sig((p.pg0 / (1 - b.fillNum)) / 1e3, 4), 'kPa abs', `p_L + p_c = ${sig(b.P / 1e3, 4)} kPa`),
     ].join('');

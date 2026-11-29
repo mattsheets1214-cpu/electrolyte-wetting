@@ -2,6 +2,17 @@
 
 All significant changes. Newest first. Dates are YYYY-MM-DD.
 
+## [2.6.0] — 2026-11-29 — independent ChatGPT critique of the plan (branch `chatgpt-plan-critique`, awaiting review)
+
+### Added
+- `docs/evidence/chatgpt-plan-critique-2026-11-29.md`: ChatGPT's critique of the 22 Oct Model A blueprint (course requirement 5), verbatim, with the prompt. It was requested after the site was built, which the file states.
+- `docs/evidence/chatgpt-site-critique-2026-11-29.md`: ChatGPT's review of the website and repository, verbatim. The video transcript was left out of that prompt by mistake, so this is not a critique of the presentation.
+- `src/content/aiDocs.js`: `independentCritique` filled; the critique listed as independent; the author's decision on each of its 11 suggestions (8 already in place, 2 modified, 1 changed now).
+
+### Changed
+- Interactive demonstration, Mode B: "Time to 95 % of equilibrium" relabelled "Time to reach 95 % of the equilibrium penetration length" (critique #9). No number changed.
+- `tests/content.test.js`: the independent critique must be by a non-Claude model and its file must exist.
+
 ## [2.5.0] — 2026-11-29 — second implementation (Model B) and model comparison (branch `add-model-b-comparison`, awaiting review)
 
 Repository record only; nothing on the website changes.
